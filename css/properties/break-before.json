@@ -289,7 +289,9 @@
               "chrome_android": "mirror",
               "edge": "mirror",
               "firefox": {
-                "version_added": "65"
+                "version_added": "65",
+                "partial_implementation": true,
+                "notes": "Treated the same as `page`: only one page break is forced, and no blank page is inserted to make the next page a left page."
               },
               "firefox_android": "mirror",
               "oculus": "mirror",
@@ -814,7 +816,9 @@
               "chrome_android": "mirror",
               "edge": "mirror",
               "firefox": {
-                "version_added": "65"
+                "version_added": "65",
+                "partial_implementation": true,
+                "notes": "Treated the same as `page`: only one page break is forced, and no blank page is inserted to make the next page a right page."
               },
               "firefox_android": "mirror",
               "oculus": "mirror",
