@@ -1160,9 +1160,9 @@
             },
             "firefox": [
               {
-                "version_added": "117",
+                "version_added": "137",
                 "partial_implementation": true,
-                "notes": "Only supported on Windows. Behind a flag on other operating systems."
+                "notes": "Only supported on Windows and Linux. Behind a flag on macOS."
               },
               {
                 "version_added": "117",
@@ -1173,9 +1173,17 @@
                     "value_to_set": "true"
                   }
                 ]
+              },
+              {
+                "version_added": "117",
+                "version_removed": "137",
+                "partial_implementation": true,
+                "notes": "Only supported on Windows. Behind a flag on other operating systems."
               }
             ],
-            "firefox_android": "mirror",
+            "firefox_android": {
+              "version_added": "137"
+            },
             "oculus": "mirror",
             "opera": "mirror",
             "opera_android": "mirror",
